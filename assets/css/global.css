@@ -4,14 +4,25 @@
 }
 
 body {
-    background-color: #f6f8fc;
+    background-image: url('https://wallpaperbat.com/img/184008310-vibrant-pokemon-adventure-ultra-hd-wallpaper-by-.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(255, 255, 255, 0.6);
+    background-blend-mode: lighten;
 }
+
+
 
 .content {
     width: 100vw;
     height: 100vh;
     padding: 1rem;
-    background-color: #fff;
+    margin: 0 auto;
+    background-size: auto;
 }
 
 @media screen and (min-width: 992px) {
